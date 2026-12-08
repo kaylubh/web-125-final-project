@@ -18,5 +18,5 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
-  publicPath: 'web-125-final-project/',
+  base: 'web-125-final-project/',
 })
