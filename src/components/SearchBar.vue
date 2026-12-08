@@ -52,14 +52,14 @@ function handleSuggestionClick(suggestion) {
   <div class="mx-auto max-w-7xl p-4 text-lg">
     <!-- search field -->
     <form @submit.prevent>
-      <div class="flex items-center rounded-lg border border-indigo-600/30 bg-white shadow-lg">
-        <i class="fa-solid fa-magnifying-glass p-2 text-indigo-600"></i>
+      <div class="flex items-center rounded-lg border border-amber-600/30 bg-white shadow-lg">
+        <i class="fa-solid fa-magnifying-glass p-2 text-amber-600"></i>
         <input
           v-model="searchQuery.query"
           @input="handleSearch"
           type="text"
           placeholder="Add a location..."
-          class="w-full rounded-r-lg border-0 p-2 outline-0 ring-inset focus:ring-2 focus:ring-indigo-600"
+          class="w-full rounded-r-lg border-0 p-2 outline-0 ring-inset focus:ring-2 focus:ring-amber-600"
         />
       </div>
     </form>
@@ -68,7 +68,7 @@ function handleSuggestionClick(suggestion) {
       <div v-for="suggestion in searchQuery.suggestions" :key="suggestion.id">
         <button
           @click="handleSuggestionClick(suggestion)"
-          class="my-2 w-full px-3 text-left hover:font-bold hover:text-indigo-600"
+          class="my-2 w-full px-3 text-left hover:font-bold hover:text-amber-600"
         >
           {{ suggestion.name }}, {{ suggestion.region }}, {{ suggestion.country }}
         </button>

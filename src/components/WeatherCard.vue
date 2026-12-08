@@ -51,13 +51,13 @@ onMounted(async () => {
   <figure
     v-if="weatherForecast"
     @click="handleCardClick"
-    class="rounded-lg shadow-lg transition-transform duration-300 hover:scale-103 hover:cursor-pointer hover:shadow-xl hover:shadow-indigo-600/50"
+    class="rounded-lg shadow-lg transition-transform duration-300 hover:scale-103 hover:cursor-pointer hover:shadow-xl hover:shadow-amber-600/50"
   >
     <div class="flex justify-between rounded-t-lg bg-amber-600 p-4 text-white">
       <h2 class="text-lg font-semibold">{{ props.location.name }}</h2>
       <p class="text-sm text-white">{{ props.location.region }}</p>
     </div>
-    <div class="flex items-center justify-between bg-indigo-600 p-4 font-bold text-white">
+    <div class="flex items-center justify-between bg-amber-600 p-4 font-bold text-white">
       <img
         :src="weatherForecast.current.condition.icon"
         :alt="weatherForecast.current.condition.text"
@@ -66,7 +66,7 @@ onMounted(async () => {
       <p class="mt-2 text-xl">{{ weatherForecast.current.condition.text }}</p>
       <p class="text-xl">{{ weatherForecast.current.temp_f }}°F</p>
     </div>
-    <div class="flex justify-between bg-indigo-600 p-4 text-white">
+    <div class="flex justify-between bg-amber-600 p-4 text-white">
       <p>High: {{ weatherForecast.forecast.forecastday[0].day.maxtemp_f }}°F</p>
       <p>Low: {{ weatherForecast.forecast.forecastday[0].day.mintemp_f }}°F</p>
     </div>

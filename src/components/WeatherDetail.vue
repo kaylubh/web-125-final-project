@@ -21,7 +21,7 @@ const activeTab = ref('3-day') // default to 3-day forecast
 <template>
   <section v-if="weatherForecast" class="w-full rounded-xl bg-white p-6 shadow-2xl">
     <button
-      class="mb-4 inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700"
+      class="mb-4 inline-flex items-center rounded-lg bg-amber-600 px-4 py-2 text-sm font-medium text-white hover:bg-amber-700"
       @click="$emit('back')"
     >
       ← Back to all locations
@@ -57,7 +57,7 @@ const activeTab = ref('3-day') // default to 3-day forecast
           class="pb-2 text-lg font-semibold transition-colors"
           :class="
             activeTab === '3-day'
-              ? 'border-b-2 border-indigo-600 text-indigo-600'
+              ? 'border-b-2 border-amber-600 text-amber-600'
               : 'text-gray-500 hover:text-gray-700'
           "
           @click="activeTab = '3-day'"
@@ -69,7 +69,7 @@ const activeTab = ref('3-day') // default to 3-day forecast
           class="pb-2 text-lg font-semibold transition-colors"
           :class="
             activeTab === 'hourly'
-              ? 'border-b-2 border-indigo-600 text-indigo-600'
+              ? 'border-b-2 border-amber-600 text-amber-600'
               : 'text-gray-500 hover:text-gray-700'
           "
           @click="activeTab = 'hourly'"
